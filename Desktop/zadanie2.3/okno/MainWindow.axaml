@@ -1,0 +1,69 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="460" d:DesignHeight="260"
+        Width="460" Height="260"
+        x:Class="okno.MainWindow"
+        Title="Okno agenta"
+        WindowStartupLocation="CenterScreen"
+        Background="#E0E7FF">
+    <Panel>
+        <!-- Subtelne tło geometryczne -->
+        <Ellipse Width="140" Height="140"
+                 Fill="#C7D2FE"
+                 Opacity="0.5"
+                 HorizontalAlignment="Left"
+                 VerticalAlignment="Top"
+                 Margin="-30,-30,0,0"/>
+
+        <Ellipse Width="100" Height="100"
+                 Fill="#A5B4FC"
+                 Opacity="0.4"
+                 HorizontalAlignment="Right"
+                 VerticalAlignment="Bottom"
+                 Margin="0,0,-20,-20"/>
+
+        <StackPanel HorizontalAlignment="Center" 
+                    VerticalAlignment="Center"
+                    Spacing="8">
+            <!-- Mała plakietka od agenta -->
+            <Border Background="#C7D2FE" 
+                    CornerRadius="12" 
+                    Padding="10,4" 
+                    HorizontalAlignment="Center"
+                    Margin="0,0,0,4">
+                <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                    <Ellipse Width="6" Height="6" Fill="#10B981" VerticalAlignment="Center"/>
+                    <TextBlock Text="Zadanie ukończone ✨" 
+                               FontSize="11" 
+                               FontFamily="Century Gothic" 
+                               FontWeight="SemiBold" 
+                               Foreground="#312E81"/>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Text="okno agenta" 
+                       HorizontalAlignment="Center" 
+                       FontSize="32" 
+                       FontFamily="Century Gothic" 
+                       FontWeight="Bold" 
+                       Foreground="#4F46E5"/>
+            <Rectangle Width="36" Height="3" 
+                       Fill="#818CF8" 
+                       RadiusX="1.5" RadiusY="1.5" 
+                       HorizontalAlignment="Center"/>
+            <TextBlock Text="agent sam robi okno" 
+                       HorizontalAlignment="Center"
+                       FontFamily="Century Gothic"
+                       FontSize="14"
+                       Foreground="#6B7280"/>
+            <TextBlock Text="Świetne zadanie - taka praca nad oknem to czysta przyjemność!" 
+                       HorizontalAlignment="Center"
+                       FontFamily="Century Gothic"
+                       FontSize="13"
+                       FontStyle="Italic"
+                       Foreground="#4338CA"/>
+        </StackPanel>
+    </Panel>
+</Window>
